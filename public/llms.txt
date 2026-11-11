@@ -1,25 +1,23 @@
-# Pacific Mule
+# Brim Systems
 
-> Independent digital studio focused on automotive web design and e-commerce development.
+> Independent digital studio building websites, online stores, web applications, CRM integrations and business automation.
 
-Official website: https://pacificmule.com/en
-Spanish website: https://pacificmule.com/es
+Russian website: https://pacificmule.com/ru
+English website: https://pacificmule.com/en
 
 ## Services
-- Custom websites and online stores
+- Websites, online stores and web applications
 - Website redesign and modernization
-- E-commerce and content management integrations, including Saleor and Payload CMS when appropriate
-- Technical SEO, search-friendly content, analytics and product image refinement
-
-## Industry focus
-Automotive parts and accessories, wheels and tires, dealerships, custom shops, detailing, and automotive service businesses.
+- E-commerce, CRM integrations and business automation, including Saleor and Payload CMS when appropriate
+- Technical SEO, search-friendly content and analytics
 
 ## Selected work
 - https://147pacific.com
 - https://hecosvc.com
 - https://progressive-auto-sports.vercel.app
+- https://w3league.net/ru
 
 ## Contact
-Visit https://pacificmule.com/en#contact
+Visit https://pacificmule.com/ru#contact
 
 We do not guarantee search rankings or outcomes in AI-generated answers.
