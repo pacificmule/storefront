@@ -8,9 +8,9 @@ export const content = {
     heroDesc: 'Distinctive websites and high-performance online stores for automotive businesses ready to go further.',
     heroCta: 'Let’s build yours', heroSecondary:'Explore our work', scroll:'SCROLL TO EXPLORE',
     strip:['Design-led','Commerce-ready','Built to perform'],
-    workLabel:'01 / SELECTED WORK', workTitle:'Proof is in the', workAccent:'projects.', workDesc:'Real-world experience across automotive retail, accessories, and services. Selected projects delivered by our team.',
-    caseTypes:['Truck accessories & e-commerce','Automotive service & equipment','Wheels, retail & digital showroom'],
-    caseDescriptions:['A product-focused website for truck accessories, with immersive product storytelling, detailed accessory pages, a shopping catalog, and a cohesive visual system.','An automotive equipment and service website with prominent product navigation, technical information, service content, and clear paths to customer inquiries.','A refreshed digital showroom combining custom wheel shopping, vehicle galleries, brand browsing, and an expressive automotive identity.'],
+    workLabel:'01 / SELECTED WORK', workTitle:'Proof is in the', workAccent:'projects.', workDesc:'Selected projects delivered by our team, from automotive retail and services to community platforms.',
+    caseTypes:['Truck accessories & e-commerce','Automotive service & equipment','Wheels, retail & digital showroom','Gaming community & web platform'],
+    caseDescriptions:['A product-focused website for truck accessories, with immersive product storytelling, detailed accessory pages, a shopping catalog, and a cohesive visual system.','An automotive equipment and service website with prominent product navigation, technical information, service content, and clear paths to customer inquiries.','A refreshed digital showroom combining custom wheel shopping, vehicle galleries, brand browsing, and an expressive automotive identity.','A community platform for Warcraft III: The Frozen Throne, with player profiles, match history, live multiplayer, and a home for the classic DotA map.'],
     viewProject:'Visit website', caseNote:'Gallery images are real screenshots supplied from our selected projects. Explore each gallery to see more pages.',
     expertiseLabel:'02 / WHAT WE DO', expertiseTitle:'Every pixel has', expertiseAccent:'a purpose.', expertiseDesc:'From first conversation to launch, we make the complicated feel simple.',
     services:[
@@ -32,6 +32,7 @@ export const content = {
       {q:'Do you guarantee Google or AI search rankings?',a:'No one can responsibly guarantee rankings. We implement technical SEO, structured data and clear, helpful content to support discoverability.'}
     ],
     contactLabel:'04 / LET’S TALK', contactTitle:'Have a project', contactAccent:'in mind?', contactDesc:'Tell us what you’re building. We’ll help figure out the right next step — no technical brief required.', contactButton:'Email us about your project', contactSubject:'New project inquiry — Pacific Mule', contactBody:'Hi Pacific Mule,\n\nMy company:\nWebsite (if any):\nWhat I need:\nTimeline:\n\nThanks!',
+    formKicker:'NEW MESSAGE', formTitle:'Send a message', formText:'Leave your name and email. We’ll reply to that address.', formName:'Name', formEmail:'Email', formMessage:'Message', formNamePh:'Your name', formEmailPh:'you@company.com', formMessagePh:'What are you building?', formSend:'Send message', formSending:'Sending', formCancel:'Cancel', formClose:'Close', toastOkTitle:'Message sent', toastOkText:'Thanks — we’ll reply to your email.', toastErrTitle:'Message not sent', toastErrText:'Something went wrong. Please try again.',
     footerText:'Digital experiences for businesses that move.', footerNote:'Independent digital studio · Automotive focused', backToTop:'Back to top', rights:'All rights reserved.',
     seoTitle:'Pacific Mule | Automotive Web Design & E-commerce Development', seoDescription:'Custom automotive websites, online stores, redesigns, e-commerce integrations, SEO and digital content. Built with care by Pacific Mule.'
   },
@@ -42,9 +43,9 @@ export const content = {
     heroDesc:'Sitios web distintivos y tiendas online de alto rendimiento para empresas del sector automotriz listas para llegar más lejos.',
     heroCta:'Creemos el tuyo',heroSecondary:'Ver proyectos',scroll:'DESLIZA PARA EXPLORAR',
     strip:['Diseño con intención','Listos para vender','Creados para rendir'],
-    workLabel:'01 / PROYECTOS',workTitle:'El trabajo habla',workAccent:'por sí solo.',workDesc:'Experiencia real en comercio automotriz, accesorios y servicios. Una selección de proyectos realizados por nuestro equipo.',
-    caseTypes:['Accesorios para camionetas y comercio online','Servicios y equipos automotrices','Llantas, comercio y showroom digital'],
-    caseDescriptions:['Un sitio centrado en accesorios para camionetas, con presentación visual de productos, páginas detalladas y un catálogo de compras.','Un sitio de equipos y servicios automotrices con navegación de productos, información técnica y vías claras de contacto.','Una vitrina digital renovada que combina venta de llantas, galerías de vehículos, exploración de marcas y una identidad automotriz distintiva.'],
+    workLabel:'01 / PROYECTOS',workTitle:'El trabajo habla',workAccent:'por sí solo.',workDesc:'Una selección de proyectos realizados por nuestro equipo, del comercio automotriz a plataformas comunitarias.',
+    caseTypes:['Accesorios para camionetas y comercio online','Servicios y equipos automotrices','Llantas, comercio y showroom digital','Comunidad gamer y plataforma web'],
+    caseDescriptions:['Un sitio centrado en accesorios para camionetas, con presentación visual de productos, páginas detalladas y un catálogo de compras.','Un sitio de equipos y servicios automotrices con navegación de productos, información técnica y vías claras de contacto.','Una vitrina digital renovada que combina venta de llantas, galerías de vehículos, exploración de marcas y una identidad automotriz distintiva.','Una plataforma comunitaria para Warcraft III: The Frozen Throne, con perfiles de jugadores, historial de partidas, multijugador en vivo y un espacio para el mapa clásico de DotA.'],
     viewProject:'Visitar sitio',caseNote:'Las galerías muestran capturas reales facilitadas de los proyectos. Explora las imágenes para descubrir sus páginas.',
     expertiseLabel:'02 / QUÉ HACEMOS',expertiseTitle:'Cada píxel tiene',expertiseAccent:'un propósito.',expertiseDesc:'Desde la primera conversación hasta el lanzamiento, simplificamos lo complejo.',
     services:[
@@ -66,6 +67,7 @@ export const content = {
       {q:'¿Garantizan posiciones en Google o búsquedas con IA?',a:'No es responsable garantizar posiciones. Implementamos SEO técnico, datos estructurados y contenido claro para mejorar la visibilidad.'}
     ],
     contactLabel:'04 / HABLEMOS',contactTitle:'¿Tienes un proyecto',contactAccent:'en mente?',contactDesc:'Cuéntanos qué quieres crear. Te ayudamos a encontrar el siguiente paso sin necesitar un documento técnico.',contactButton:'Escríbenos sobre tu proyecto',contactSubject:'Consulta de proyecto — Pacific Mule',contactBody:'Hola Pacific Mule,\n\nMi empresa:\nSitio web (si tengo):\nQué necesito:\nPlazo:\n\n¡Gracias!',
+    formKicker:'NUEVO MENSAJE', formTitle:'Enviar un mensaje', formText:'Deja tu nombre y correo. Te responderemos a esa dirección.', formName:'Nombre', formEmail:'Correo', formMessage:'Mensaje', formNamePh:'Tu nombre', formEmailPh:'tu@empresa.com', formMessagePh:'¿Qué quieres crear?', formSend:'Enviar mensaje', formSending:'Enviando', formCancel:'Cancelar', formClose:'Cerrar', toastOkTitle:'Mensaje enviado', toastOkText:'Gracias. Te responderemos por correo.', toastErrTitle:'No se pudo enviar', toastErrText:'Algo salió mal. Inténtalo de nuevo.',
     footerText:'Experiencias digitales para empresas en movimiento.',footerNote:'Estudio digital independiente · Especialistas en automoción',backToTop:'Volver arriba',rights:'Todos los derechos reservados.',
     seoTitle:'Pacific Mule | Diseño Web Automotriz y Tiendas Online',seoDescription:'Sitios web automotrices, tiendas online, rediseño, integraciones e-commerce, SEO y contenido digital. Desarrollo a medida por Pacific Mule.'
   }
